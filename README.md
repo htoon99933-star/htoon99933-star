@@ -1,24 +1,35 @@
+<p align="center">
+  <img src="banner.png" alt="htwn banner" width="100%" />
+</p>
+
 <div align="center">
 
-# ✨ Htwn ✨
+### ✦ Hi, I'm Htoon (`htwn`) ✦
 
-**Computer Science Student · AI, Machine Learning & Software Development**
+**Computer Science Student · AI & Software Development**
 
-✦ Saudi Arabia · Shaqra University ✦
-
-*Turning ideas into code — one thoughtful project at a time.*
+*Learning, creating, and shaping tomorrow with AI.*
 
 </div>
 
 ---
 
 > [!NOTE]
-> **🌟 About Me**
-> - Passionate about **Artificial Intelligence**, **Machine Learning**, **Data Analysis**, **Algorithms**, and **Databases**.
-> - Enjoy building clean, practical software and organizing clear, visual project documentation.
+> **🌊 About Me**
+> - Focused on **Artificial Intelligence**, **Machine Learning**, **Data Analysis**, **Algorithms**, and **Database Systems**.
+> - Building intelligent applications and clean, well-documented software projects.
 
 > [!TIP]
-> **💻 Tools & Stack**
-> - **Languages & Frameworks:** Python · Java · SQL (MySQL) · HTML · CSS · JavaScript · Flask
-> - **Data & ML:** Pandas · NumPy · Matplotlib · Scikit-Learn · MobileNetV2
-> - **Environment:** Windows · PyCharm · VS Code · Jupyter Notebook · GitHub
+> **🛠️ Tech Stack & Tools**
+> - **Languages:** Python · Java · SQL (MySQL) · HTML · CSS · JavaScript
+> - **AI & Data:** Pandas · NumPy · Matplotlib · Scikit-Learn · MobileNetV2 · OpenCV
+> - **Frameworks & Tools:** Flask · PyCharm · VS Code · Jupyter Notebook · Git & GitHub
+
+---
+
+### 📌 Featured Projects
+
+| Project | Focus | Tech Stack |
+| :--- | :--- | :--- |
+| **[DermaSenseAI](https://github.com/htoon99933-star/DermaSenseAI)** | AI Skincare Analysis & Recommendation Web App | `Python` `MobileNetV2` `SVM` `Flask` `HTML/CSS/JS` |
+| **[Flights-Data-Analysis](https://github.com/htoon99933-star/Flights-Data-Analysis)** | Exploratory Data Analysis & Flight Delay Insights | `Python` `Pandas` `NumPy` `Matplotlib` |
