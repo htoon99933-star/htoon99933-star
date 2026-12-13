@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**htoon99933-star/htoon99933-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ✨ Htwn ✨
 
-Here are some ideas to get you started:
+**Computer Science Student · AI, Machine Learning & Software Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✦ Saudi Arabia · Shaqra University ✦
+
+*Turning ideas into code — one thoughtful project at a time.*
+
+</div>
+
+---
+
+> [!NOTE]
+> **🌟 About Me**
+> - Passionate about **Artificial Intelligence**, **Machine Learning**, **Data Analysis**, **Algorithms**, and **Databases**.
+> - Enjoy building clean, practical software and organizing clear, visual project documentation.
+
+> [!TIP]
+> **💻 Tools & Stack**
+> - **Languages & Frameworks:** Python · Java · SQL (MySQL) · HTML · CSS · JavaScript · Flask
+> - **Data & ML:** Pandas · NumPy · Matplotlib · Scikit-Learn · MobileNetV2
+> - **Environment:** Windows · PyCharm · VS Code · Jupyter Notebook · GitHub
