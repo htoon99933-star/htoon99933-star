@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### ✦ Hi, I'm Htoon (`htwn`) ✦
+### ✦ Hi, I'm htwn ✦
 
 **Computer Science Student · AI & Software Development**
 
@@ -43,6 +43,10 @@
 
 ### 🏆 Certifications & Digital Badges
 
+<p align="center">
+  <img src="certificates.png" alt="My Certifications" width="100%" />
+</p>
+
 #### 🤖 Artificial Intelligence, Governance & Code Generation (`IBM SkillsBuild` · Credly)
 
 | Badge / Certificate | Issuer | Issued | Credential |
@@ -60,4 +64,3 @@
 | Certificate | Issuer | Issued | Credential ID / Verification |
 | :--- | :--- | :--- | :--- |
 | **HTML Essentials** | Cisco Networking Academy (Shaqra University) | Dec 13, 2026 | ID: `164abacf-be08-423b-8b29-137820e3c006` *(Add Credly link when available)* |
-```[cite: 8, 9, 10]
