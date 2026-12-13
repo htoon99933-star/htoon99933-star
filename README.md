@@ -4,11 +4,7 @@
 
 <div align="center">
 
-### ✦ Hi, I'm htwn ✦
 
-**Computer Science Student · AI & Software Development**
-
-*Learning, creating, and shaping tomorrow with AI.*
 
 </div>
 
