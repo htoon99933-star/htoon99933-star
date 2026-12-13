@@ -31,5 +31,10 @@
 
 | Project | Focus | Tech Stack |
 | :--- | :--- | :--- |
-| **[DermaSenseAI](https://github.com/htoon99933-star/DermaSenseAI)** | AI Skincare Analysis & Recommendation Web App | `Python` `MobileNetV2` `SVM` `Flask` `HTML/CSS/JS` |
+| **[DermaSense-Ai](https://github.com/htoon99933-star/DermaSense-Ai)** | AI Skincare Analysis & Recommendation Web App | `Python` `MobileNetV2` `SVM` `Flask` `HTML/CSS/JS` |
 | **[Flights-Data-Analysis](https://github.com/htoon99933-star/Flights-Data-Analysis)** | Exploratory Data Analysis & Flight Delay Insights | `Python` `Pandas` `NumPy` `Matplotlib` |
+| **[ai_sudoku](https://github.com/htoon99933-star/ai_sudoku)** | Sudoku Solver & Generator Powered by AI Algorithms | `Python` `Backtracking` `OpenCV` `Pygame` |
+| **[parking-lot-traker](https://github.com/htoon99933-star/parking-lot-traker)** | Computer Vision & IoT Parking Lot Space Detection | `Python` `OpenCV` `YOLO` `Computer Vision` |
+| **[Knapsack-Problem-Greedy-vs-Dynamic-Programming](https://github.com/htoon99933-star/Knapsack-Problem-Greedy-vs-Dynamic-Programming-)** | Comparative Study & Benchmark of Optimization Algorithms | `Python` `Algorithms` `Dynamic Programming` `Greedy` |
+| **[project-web](https://github.com/htoon99933-star/project-web)** | Full-Stack Web Application Development & Responsive Design | `HTML` `CSS` `JavaScript` `Web Dev` |
+| **[architecture](https://github.com/htoon99933-star/architecture)** | Software Architecture Design, Diagrams & System Patterns | `System Design` `Architecture` `Documentation` |
